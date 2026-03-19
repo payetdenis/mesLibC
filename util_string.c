@@ -1,3 +1,4 @@
+//OK !
 #include "util_string.h"
 
 int length(char* texte){ //Exo 2 
